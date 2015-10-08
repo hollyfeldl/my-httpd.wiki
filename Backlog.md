@@ -1,6 +1,7 @@
 ## Stuff to do
 
 * config file for apache2
+* add feedly and stitcher to markland.html
 * config for ssl
 * script for building the container
 * script for building the Google container service
