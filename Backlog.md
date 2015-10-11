@@ -5,6 +5,7 @@
 * config for ssl
 * move cloud service set up so it uses JSON format 
 * determine DNS name move procedure - in progress
+* figure out how to attach domain name to external endpoint
 * prep for lets encrypt (https://letsencrypt.org/2015/08/07/updated-lets-encrypt-launch-schedule.html)
 
 ## Stuff done
