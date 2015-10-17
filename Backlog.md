@@ -3,6 +3,7 @@
 
 * add feedly and stitcher to markland.html
 * address issue with OCSP Stapling
+* formalize regression testing
 * figure out port 80 redirect
 * move cloud service set up so it uses JSON format 
 * determine DNS name move procedure - in progress
