@@ -2,6 +2,8 @@
 
 
 * add feedly and stitcher to markland.html
+* address issue with OCSP Stapling
+* figure out port 80 redirect
 * move cloud service set up so it uses JSON format 
 * determine DNS name move procedure - in progress
 * figure out how to attach domain name to external endpoint
@@ -10,7 +12,7 @@
 * move to django based site
 
 ## Stuff done
-* script for building the container - 2015-10-10
-* script for building the Google container service - 2015-10-10
 * config file for apache2 - 2015-10-17
 * config for ssl - 2015-10-17
+* script for building the container - 2015-10-10
+* script for building the Google container service - 2015-10-10
