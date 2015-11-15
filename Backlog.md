@@ -2,6 +2,7 @@
 
 * figure out rolling updates
 * move update procedure to chef
+* properly expire pages on update
 * move logging and content to external storage object
 * address issue with OCSP Stapling
 * write down some requirements so we know where we are going and when we are done
