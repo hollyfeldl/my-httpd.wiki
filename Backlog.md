@@ -6,19 +6,19 @@
 * address issue with OCSP Stapling
 * write down some requirements so we know where we are going and when we are done
 * formalize regression testing
-* build the LE auth token for registration into the site
 * make list of links externally configurable
 * move to django based site
-* implement SASS / RUBY for the style sheets
-* install ruby-full in the container for SASS
+* use the LE manual request method to get certificates
+* build the LE auth token for registration into the site
+* update build scripts to use JSON format
 
 ## Stuff in progress
 
-* use the LE manual request method to get certificates
-* update build scripts to use JSON format
 
 ## Stuff done
-* Now that container version is in place, implement out rolling updates -- abandoned - 2016-03-26
+* Now that container version is in place, implement out rolling updates - 2016-04-03
+* implement SASS / RUBY for the style sheets - 2016-04-03
+* install ruby-full in the container for SASS - abandon - just run SASS on container rebuild - 2016-04-03
 * figure out port 80 redirect - 2015-12-07
 * move cloud service set up so it uses JSON format - 2015-12-07
 * determine DNS name move procedure - 2015-11-14
