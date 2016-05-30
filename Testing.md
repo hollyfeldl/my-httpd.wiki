@@ -5,7 +5,7 @@ Testing is done using the Selenium IDE and a basic testing suite of scripts defi
 ## Testing Process
 
 1. Generate the container locally
-2. run it `docker run -it -p 80:80 -p 443:443 my-httpd:curtest`
+2. run `docker run -it -p 80:80 -p 443:443 my-httpd:curtest`
 3. launch the Selenium IDE in Firefox and run the `test_markrank_net_suite.html` suite
 
 
