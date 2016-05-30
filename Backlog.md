@@ -1,11 +1,10 @@
 ## Stuff to do
 
+* move private key away from ECC
 * move update procedure to chef
-* properly expire pages on update
 * move logging and content to external storage object
 * address issue with OCSP Stapling
 * write down some requirements so we know where we are going and when we are done
-* formalize regression testing
 * make list of links externally configurable
 * move to django based site
 * use the LE manual request method to get certificates
@@ -14,8 +13,10 @@
 
 ## Stuff in progress
 
+* formalize regression testing - implemented Selenium
 
 ## Stuff done
+* properly expire pages on update - non-issue - 2016-05-30
 * Now that container version is in place, implement out rolling updates - 2016-04-03
 * implement SASS / RUBY for the style sheets - 2016-04-03
 * install ruby-full in the container for SASS - abandon - just run SASS on container rebuild - 2016-04-03
